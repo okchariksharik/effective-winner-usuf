@@ -58,7 +58,7 @@ Let's do a test
 CouGAR.
 
 GNR. That's Galaxy News Radio
-
+ ЩЬ сфвл нщг уащыежа
 Not in there, but somewhere else I will put the table.
 
 ## АРЧ-файл .exe / архив .tar.gz (remind me to put a table in here)
