@@ -1,2 +1,2 @@
 # effective-winner-usuf
-DADA DLYA VAS (ibs rsm)
+DA TO PROST MOY PROJET NO V NOVOM IMAGE

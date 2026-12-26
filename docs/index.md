@@ -1,0 +1,82 @@
+# Welcome to MkDocs - ИНДИВИДУАЛЬНОЕ ЗАДАНИЕ АРТЕМИЯ ИШАКОВА
+
+For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+
+## Commands
+
+* `mkdocs new [dir-name]` - Create a new project.
+* `mkdocs serve` - Start the live-reloading docs server.
+* `mkdocs build` - Build the documentation site.
+* `mkdocs -h` - Print help message and exit.
+
+## Интерфейс приложения
+
+Здесь ничего не быол. Бык. Но теперь здесь описание интерфейса приложения.
+
+## Краткое описание модуля main.py
+
+Модуль ЬФШТ.ПАЙ сожердит следующее:
+    -
+    -
+    -
+
+##  Как модули взаимодействуют. Ну а потомошучки штукчу о всiх модулях да да.
+Главный модуль приложения. Содержит цикл while, обновляющий
+
+Да ада и нет. Есть только ра.й. И он на земле . в сша.
+
+## Содержание модулей
+
+### Содержание модуля еmpty_csv_files.py
+
+Модуль очитерзающий файлы
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+main.py содержит таймер- это главна
+
+## Coдepжaниe мoдyлeй
+## LLC Like a company
+
+                                                                                        Write like a company writes their docs, but also *ALSO* write like ah whatever. Get whatever from XOLUANTI CLONES AND PASTE IT AND REPHRASE IT BASICALLY. YEP THAT IS BASICALLY IT>
+### More terminology.
+
+Let's do a test
+
+CouGAR.
+
+GNR. That's Galaxy News Radio
+
+
+
+
+
+
+
+
+
+
+m
+
+
+
+
+					Ta- TA- TATAA _TAVRIAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYyy
+
+
+5
+99
+
+############ Мадуль-хаулдуль гаувандуль, шмотель-потель и ухотель а сегодня мы будет трапать, трапать - это значит слушать музыку
